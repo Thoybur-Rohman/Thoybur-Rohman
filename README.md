@@ -47,4 +47,4 @@ Currently an **Artificial Intelligence Engineer at The TJX Companies**. Previous
 
 </details>
 
-**Focus:** AI · Software Engineering · Cloud · Cybersecurity
+**Focus:** AI · Software Engineering · Cloud · Cybersecurity · AI Governance and Architecture
