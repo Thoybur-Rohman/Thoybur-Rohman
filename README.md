@@ -1,7 +1,7 @@
 # Thoy (aka GitDuck)
 
 **AI Engineer at The TJX Companies**  
-London, UK · [LinkedIn](https://www.linkedin.com/in/thoybur/) · [ResearchGate](https://www.researchgate.net/profile/Thoybur-Rohman) · [X](https://x.com/T44yyb)
+Berkshire, UK · [LinkedIn](https://www.linkedin.com/in/thoybur/) · [ResearchGate](https://www.researchgate.net/profile/Thoybur-Rohman) · [X](https://x.com/T44yyb)
 
 AI Engineer and First-Class Computer Science graduate. I build practical software and AI solutions, with interests in cloud technologies, cybersecurity and architecture
 
