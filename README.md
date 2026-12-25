@@ -1,28 +1,50 @@
-# Thoybur Samir Rohman
+# Thoy (aka FitDuck)
 
-**Software Engineer | AI and Full-Stack Development**
+**AI Engineer at The TJX Companies**  
+London, UK · [LinkedIn](https://www.linkedin.com/in/thoybur/) · [ResearchGate](https://www.researchgate.net/profile/Thoybur-Rohman) · [X](https://x.com/T44yyb)
 
-London, UK · [LinkedIn](https://www.linkedin.com/in/thoybur/) · [X / Twitter](https://x.com/T44yyb)
+AI Engineer and First-Class Computer Science graduate. I build practical software and AI solutions, with interests in cloud technologies and cybersecurity.
 
-I am a London-based software engineer working across AI, full-stack development, software architecture, algorithms, and cybersecurity. I turn complex problems into practical, maintainable software and enjoy building tools that combine research, engineering, and real-world use cases.
+<details>
+<summary><strong>Education</strong></summary>
 
-## Experience
+**BSc Computer Science (Artificial Intelligence), First Class**  
+Brunel University London · 2020–2024 · **95% GPA**
 
-- AI application development and practical machine-learning workflows
-- Full-stack web application development
-- Software architecture and microservice architecture analysis
-- Algorithm design, implementation, and problem solving
-- Cybersecurity research and hands-on technical challenges
+</details>
 
-## Awards & Recognition
+<details>
+<summary><strong>Awards</strong></summary>
 
-- **Best Software Innovation** — Made in Brunel 2022, awarded for Tech Donate.
+- **TJX CTF (Hack The Box)** — 2× Winner
+- **Technical Excellence Award** — The TJX Companies · 2024
+- **Rising Star Award** — The TJX Companies · 2024
+- **Cybersecurity Awareness Month Winner** — The TJX Companies · 2025
+- **Made in Brunel Software Innovation Award** — Winner, 2022 and 2024
+- **BCS Prize** — Brunel University London · 2024
+- **Open Research Awards** — Brunel University London · 2024
+- **Catfé Innovator Award** — RevenueCat · 2025
+- **Venture Competition Finalist** — Brunel University London · 2024
 
-## Skills
+</details>
 
-`C#` `Java` `Python` `JavaScript` `AI` `Full-Stack Development` `Software Architecture` `Algorithms` `Cybersecurity`
+<details>
+<summary><strong>Certifications</strong></summary>
 
-## Contact
+- Microsoft Certified: Azure Fundamentals, Azure AI Fundamentals, Azure Data Fundamentals, and Security, Compliance, and Identity Fundamentals
+- GitHub Copilot (GH-300)
+- IBM Artificial Intelligence Fundamentals
+- Secure Code Warrior Cyber Ninja Blue Belt and White Belt
+- Lean Six Sigma Yellow Belt
+- Global IT General Controls & SDP Compliance
 
-- [LinkedIn](https://www.linkedin.com/in/thoybur/)
-- [X / Twitter](https://x.com/T44yyb)
+</details>
+
+<details>
+<summary><strong>Experience</strong></summary>
+
+Currently an **Artificial Intelligence Engineer at The TJX Companies**. Previous experience includes software engineering roles and internships with TJX Europe, Brunel University London, HecoAnalytics, and the Python Software Foundation.
+
+</details>
+
+**Focus:** AI · Software Engineering · Cloud · Cybersecurity
