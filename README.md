@@ -1,27 +1,22 @@
-# Thoubur Samir Rohman
+# Thoybur Samir Rohman
 
-Welcome to my GitHub! I'm Thoubur Samir Rohman, a Software Engineer specializing in the development of innovative AI software solutions.
+**Software engineer building practical AI-powered software.**
+London, UK · [LinkedIn](https://www.linkedin.com/in/thoybur/) · [X / Twitter](https://x.com/T44yyb)
 
-## 🏆 Awards & Recognitions
+I turn complex ideas into focused, maintainable software. My recent work includes AI application development, algorithmic problem solving, and research in software architecture.
 
-- **BCS, The Chartered Institute IT Prize 2024** — Honored with the British Computer Society Prize.
-- **Brunel Open Research Awards 2024** — Recognized for contributions in Open Science (Research Proposal, Data Analysis, Publication).
-- **Made in Brunel Software Innovation 2022 & 2024** — Awarded Innovation Hub Prize & Final Year Project distinction.
-- **The Venture Competition 2024** — Winner of Santander Universities & Brunel Development Fund (Top 5).
-- **REME Craftsman Cup 2018** — Achieved Gold for a nine-month project with the Royal Electrical and Mechanical Engineers (REME).
+## Selected Work
 
-## 📄 Highlighted Publications
+- [Mood Craft AI](https://github.com/Thoybur-Rohman/Mood_Craft_AI) — AI project exploring mood-based experiences.
+- [Code Algorithms](https://github.com/Thoybur-Rohman/code-algorithms) — Algorithm solutions and explanations in C#, Java, and Python.
+- [Hack The Box](https://github.com/Thoybur-Rohman/HackTheBox) — Notes and solutions from hands-on cybersecurity challenges.
+- [Tech Donate](https://github.com/Thoybur-Rohman/Tech-Donate-Full-Stack-Web-Application) — Full-stack web application that won the Made in Brunel 2022 software innovation award.
+- [MiSAR: MicroService Architecture Recovery Toolset](https://www.researchgate.net/publication/372907824_MiSARThe_MicroService_Architecture_Recovery_Toolset) — Research and tooling for understanding microservice architectures.
 
-I actively contribute to the academic and professional community through research and publications. A notable publication includes:
-- [MiSAR: The MicroService Architecture Recovery Toolset](https://www.researchgate.net/publication/372907824_MiSARThe_MicroService_Architecture_Recovery_Toolset), a toolset designed to enhance the recovery and understanding of microservices architectures in modern software systems.
+## Recognition
 
-## 🌐 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/thoybur-samir-rohman/">
-    <img alt="LinkedIn" title="Thoybur Rohman LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://twitter.com/T44YYB">
-    <img alt="Twitter" title="Thoybur Rohman Twitter" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white">
-  </a>
-</p>
+- **BCS, The Chartered Institute for IT Prize 2024**
+- **Brunel Open Research Award 2024**
+- **Made in Brunel Innovation Awards 2022 & 2024**
+- **Santander Universities & Brunel Development Fund Venture Competition 2024**
+- **REME Craftsman Cup 2018 — Gold**
