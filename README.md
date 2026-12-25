@@ -3,7 +3,7 @@
 **AI Engineer at The TJX Companies**  
 London, UK · [LinkedIn](https://www.linkedin.com/in/thoybur/) · [ResearchGate](https://www.researchgate.net/profile/Thoybur-Rohman) · [X](https://x.com/T44yyb)
 
-AI Engineer and First-Class Computer Science graduate. I build practical software and AI solutions, with interests in cloud technologies and cybersecurity.
+AI Engineer and First-Class Computer Science graduate. I build practical software and AI solutions, with interests in cloud technologies, cybersecurity and architecture
 
 <details>
 <summary><strong>Education</strong></summary>
@@ -47,4 +47,4 @@ Currently an **Artificial Intelligence Engineer at The TJX Companies**. Previous
 
 </details>
 
-**Focus:** AI · Software Engineering · Cloud · Cybersecurity · AI Governance and Architecture
+**Focus:** AI Governance and Architecture · Software Engineering · Cloud · Cybersecurity 
